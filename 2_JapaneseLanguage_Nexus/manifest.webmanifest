@@ -1,0 +1,26 @@
+{
+  "name": "Japanese Language Nexus",
+  "short_name": "JP Nexus",
+  "description": "Không gian học tiếng Nhật cá nhân: FSRS, Kana, Kanji, Từ vựng, Ngữ pháp, Đọc & Nghe NHK.",
+  "start_url": "./today/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f8f5",
+  "theme_color": "#34745f",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
