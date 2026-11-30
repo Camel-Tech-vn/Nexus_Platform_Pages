@@ -1,15 +1,19 @@
 /**
  * Nexus Platform - Layer 2 Japanese Language Nexus
- * Offline-First Service Worker (Cache-First static shell, Network-Only APIs, Manual Update Trigger)
+ * Service Worker.
+ * - HTML / RSC / version.json / sw.js: network-first (always pick up a new release), cache only as offline fallback.
+ * - /_next/static/* (content-hashed filenames): cache-first.
+ * - Bump CACHE_NAME whenever this file's caching strategy changes so stale caches are purged on activate.
  */
 
-const CACHE_NAME = 'nexus-japanese-pwa-v3.0.0';
+const CACHE_NAME = 'nexus-japanese-pwa-v3.1.0';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(['./', './today/', './manifest.webmanifest']).catch(() => undefined);
-    })
+    caches
+      .open(CACHE_NAME)
+      .then((cache) => cache.addAll(['./', './today/', './manifest.webmanifest']).catch(() => undefined))
+      .then(() => self.skipWaiting())
   );
 });
 
@@ -18,9 +22,7 @@ self.addEventListener('activate', (event) => {
     caches
       .keys()
       .then((keys) =>
-        Promise.all(
-          keys.filter((k) => k !== CACHE_NAME).map((staleKey) => caches.delete(staleKey))
-        )
+        Promise.all(keys.filter((k) => k !== CACHE_NAME).map((staleKey) => caches.delete(staleKey)))
       )
       .then(() => self.clients.claim())
   );
@@ -32,6 +34,33 @@ self.addEventListener('message', (event) => {
   }
 });
 
+function networkFirst(req) {
+  return fetch(req)
+    .then((res) => {
+      if (res && res.status === 200 && res.type === 'basic') {
+        const copy = res.clone();
+        caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => undefined);
+      }
+      return res;
+    })
+    .catch(() =>
+      caches.match(req).then((cached) => cached || caches.match('./today/') || caches.match('./'))
+    );
+}
+
+function cacheFirst(req) {
+  return caches.match(req).then((cached) => {
+    if (cached) return cached;
+    return fetch(req).then((res) => {
+      if (res && res.status === 200 && res.type === 'basic') {
+        const copy = res.clone();
+        caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => undefined);
+      }
+      return res;
+    });
+  });
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -39,21 +68,12 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.includes('/api/')) return;
+  if (url.pathname.endsWith('/version.json') || url.pathname.endsWith('/sw.js')) return;
 
-  event.respondWith(
-    caches.match(req).then((cached) => {
-      if (cached) {
-        return cached;
-      }
-      return fetch(req)
-        .then((res) => {
-          if (res && res.status === 200 && res.type === 'basic') {
-            const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => undefined);
-          }
-          return res;
-        })
-        .catch(() => caches.match('./today/') || caches.match('./'));
-    })
-  );
+  if (url.pathname.includes('/_next/static/')) {
+    event.respondWith(cacheFirst(req));
+    return;
+  }
+
+  event.respondWith(networkFirst(req));
 });
