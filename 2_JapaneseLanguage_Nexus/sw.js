@@ -6,7 +6,7 @@
  * - Bump CACHE_NAME whenever this file's caching strategy changes so stale caches are purged on activate.
  */
 
-const CACHE_NAME = 'nexus-japanese-pwa-v3.1.0';
+const CACHE_NAME = 'nexus-japanese-pwa-v3.2.0';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
