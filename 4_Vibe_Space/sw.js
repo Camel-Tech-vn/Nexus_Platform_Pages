@@ -4,14 +4,14 @@
  */
 
 const CACHE_PREFIX = 'nexus-vibespace-pwa-';
-const CACHE_NAME = `${CACHE_PREFIX}v4.0.0`;
+const CACHE_NAME = `${CACHE_PREFIX}v4.0.1`;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
       .then((cache) =>
-        cache.addAll(['./', './focus/', './manifest.webmanifest']).catch(() => undefined)
+        cache.addAll(['./', './today/', './focus/', './manifest.webmanifest']).catch(() => undefined)
       )
       .then(() => self.skipWaiting())
   );
@@ -86,7 +86,9 @@ self.addEventListener('fetch', (event) => {
         return res;
       })
       .catch(() =>
-        caches.match(req).then((cached) => cached || caches.match('./focus/') || caches.match('./'))
+        caches
+          .match(req)
+          .then((cached) => cached || caches.match('./today/') || caches.match('./focus/') || caches.match('./'))
       )
   );
 });
