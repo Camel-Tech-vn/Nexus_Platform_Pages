@@ -6,7 +6,8 @@
  * - Bump CACHE_NAME whenever this file's caching strategy changes so stale caches are purged on activate.
  */
 
-const CACHE_NAME = 'nexus-japanese-pwa-v3.2.0';
+const CACHE_PREFIX = 'nexus-japanese-pwa-';
+const CACHE_NAME = `${CACHE_PREFIX}v3.2.1`;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -22,7 +23,11 @@ self.addEventListener('activate', (event) => {
     caches
       .keys()
       .then((keys) =>
-        Promise.all(keys.filter((k) => k !== CACHE_NAME).map((staleKey) => caches.delete(staleKey)))
+        Promise.all(
+          keys
+            .filter((k) => k.startsWith(CACHE_PREFIX) && k !== CACHE_NAME)
+            .map((staleKey) => caches.delete(staleKey))
+        )
       )
       .then(() => self.clients.claim())
   );
