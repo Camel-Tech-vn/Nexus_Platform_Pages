@@ -1,0 +1,37 @@
+{
+  "name": "Atlas Grove",
+  "short_name": "Atlas Grove",
+  "description": "Không gian lưu trữ ghi chú và tri thức cá nhân thuộc Nexus Platform.",
+  "start_url": "/Nexus_Platform_Pages/5_Atlas_Grove/inbox/",
+  "scope": "/Nexus_Platform_Pages/5_Atlas_Grove/",
+  "display": "standalone",
+  "background_color": "#F5F6F8",
+  "theme_color": "#5664A3",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/Nexus_Platform_Pages/5_Atlas_Grove/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/Nexus_Platform_Pages/5_Atlas_Grove/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Nexus_Platform_Pages/5_Atlas_Grove/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Nexus_Platform_Pages/5_Atlas_Grove/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
