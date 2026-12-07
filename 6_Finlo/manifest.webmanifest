@@ -1,0 +1,32 @@
+{
+  "name": "Finlo",
+  "short_name": "Finlo",
+  "description": "Quản lý Tài chính Cá nhân - Your Money. In Flow.",
+  "start_url": "/Nexus_Platform_Pages/6_Finlo/overview/",
+  "scope": "/Nexus_Platform_Pages/6_Finlo/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#246D73",
+  "background_color": "#F2F6F5",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/Nexus_Platform_Pages/6_Finlo/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/Nexus_Platform_Pages/6_Finlo/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Nexus_Platform_Pages/6_Finlo/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
