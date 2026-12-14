@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <style>
+    .mark-dark { display: none; }
+    .mark-light { display: inline; }
+    @media (prefers-color-scheme: dark) {
+      .mark-light { display: none; }
+      .mark-dark { display: inline; }
+    }
+  </style>
+  <defs>
+    <clipPath id="web_light_clip_finlo_512">
+      <path d="M 45.6 292.8 L 110.7 385.9 L 196.3 420.5 L 320.2 397.0 L 374.9 429.0 L 401.7 480.0 L 466.4 479.3 L 447.8 374.7 L 327.6 307.3 L 155.7 320.7 Z" fill-rule="evenodd"/>
+      <path d="M 50.4 158.1 L 86.5 255.6 L 159.4 307.0 L 328.0 294.3 L 431.1 351.3 L 424.0 308.5 L 328.0 236.3 L 158.0 210.2 Z" fill-rule="evenodd"/>
+      <path d="M 98.8 32.0 L 105.9 131.0 L 160.2 197.2 L 329.5 223.3 L 408.0 280.9 L 401.3 240.4 L 339.2 170.0 L 185.9 107.2 Z" fill-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="web_dark_clip_finlo_512">
+      <path d="M 45.6 292.8 L 110.7 385.9 L 196.3 420.5 L 320.2 397.0 L 374.9 429.0 L 401.7 480.0 L 466.4 479.3 L 447.8 374.7 L 327.6 307.3 L 155.7 320.7 Z" fill-rule="evenodd"/>
+      <path d="M 50.4 158.1 L 86.5 255.6 L 159.4 307.0 L 328.0 294.3 L 431.1 351.3 L 424.0 308.5 L 328.0 236.3 L 158.0 210.2 Z" fill-rule="evenodd"/>
+      <path d="M 98.8 32.0 L 105.9 131.0 L 160.2 197.2 L 329.5 223.3 L 408.0 280.9 L 401.3 240.4 L 339.2 170.0 L 185.9 107.2 Z" fill-rule="evenodd"/>
+    </clipPath>
+  </defs>
+  <g class="mark-light">
+    <path d="M 45.6 292.8 L 110.7 385.9 L 196.3 420.5 L 320.2 397.0 L 374.9 429.0 L 401.7 480.0 L 466.4 479.3 L 447.8 374.7 L 327.6 307.3 L 155.7 320.7 Z" fill="#0B1120" fill-rule="evenodd"/>
+    <path d="M 50.4 158.1 L 86.5 255.6 L 159.4 307.0 L 328.0 294.3 L 431.1 351.3 L 424.0 308.5 L 328.0 236.3 L 158.0 210.2 Z" fill="#0B1120" fill-rule="evenodd"/>
+    <path d="M 98.8 32.0 L 105.9 131.0 L 160.2 197.2 L 329.5 223.3 L 408.0 280.9 L 401.3 240.4 L 339.2 170.0 L 185.9 107.2 Z" fill="#0B1120" fill-rule="evenodd"/>
+    <g clip-path="url(#web_light_clip_finlo_512)">
+      <path d="M 98.4 32.0 L 105.9 131.0 L 160.2 197.2 L 329.4 223.3 L 408.7 281.3 L 339.2 170.1 L 333.6 194.2 L 162.4 154.0 Z" fill="#1E293B"/>
+      <path d="M 50.0 157.8 L 86.5 255.6 L 159.4 307.1 L 327.9 294.3 L 431.8 352.0 L 327.9 236.2 L 327.9 267.2 L 159.4 262.7 Z" fill="#1E293B"/>
+      <path d="M 44.8 292.5 L 110.6 385.9 L 196.4 420.5 L 320.2 396.9 L 375.0 429.1 L 401.7 480.0 L 431.8 480.0 L 408.0 416.0 L 327.6 307.3 L 342.5 353.5 L 166.9 368.4 Z" fill="#1E293B"/>
+    </g>
+  </g>
+  <g class="mark-dark">
+    <path d="M 45.6 292.8 L 110.7 385.9 L 196.3 420.5 L 320.2 397.0 L 374.9 429.0 L 401.7 480.0 L 466.4 479.3 L 447.8 374.7 L 327.6 307.3 L 155.7 320.7 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+    <path d="M 50.4 158.1 L 86.5 255.6 L 159.4 307.0 L 328.0 294.3 L 431.1 351.3 L 424.0 308.5 L 328.0 236.3 L 158.0 210.2 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+    <path d="M 98.8 32.0 L 105.9 131.0 L 160.2 197.2 L 329.5 223.3 L 408.0 280.9 L 401.3 240.4 L 339.2 170.0 L 185.9 107.2 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+    <g clip-path="url(#web_dark_clip_finlo_512)">
+      <path d="M 98.4 32.0 L 105.9 131.0 L 160.2 197.2 L 329.4 223.3 L 408.7 281.3 L 339.2 170.1 L 333.6 194.2 L 162.4 154.0 Z" fill="#E2E8F0"/>
+      <path d="M 50.0 157.8 L 86.5 255.6 L 159.4 307.1 L 327.9 294.3 L 431.8 352.0 L 327.9 236.2 L 327.9 267.2 L 159.4 262.7 Z" fill="#E2E8F0"/>
+      <path d="M 44.8 292.5 L 110.6 385.9 L 196.4 420.5 L 320.2 396.9 L 375.0 429.1 L 401.7 480.0 L 431.8 480.0 L 408.0 416.0 L 327.6 307.3 L 342.5 353.5 L 166.9 368.4 Z" fill="#E2E8F0"/>
+    </g>
+  </g>
+</svg>
