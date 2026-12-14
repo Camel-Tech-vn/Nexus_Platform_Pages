@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <clipPath id="icon_clip_japanese_512">
+      <rect x="24.0" y="24.0" width="464.0" height="464.0" rx="104.0" ry="104.0"/>
+    </clipPath>
+    <clipPath id="sym_clip_japanese_512">
+      <path d="M 158.0 205.2 L 187.0 262.0 L 269.8 292.5 L 249.5 395.2 L 295.0 367.8 L 315.5 262.5 Z" fill-rule="evenodd"/><path d="M 278.8 180.8 L 250.0 221.0 L 334.8 253.2 L 315.8 356.2 L 365.0 326.5 L 385.5 220.5 Z" fill-rule="evenodd"/><path d="M 115.0 121.8 L 146.5 182.5 L 234.2 215.2 L 263.2 175.5 Z" fill-rule="evenodd"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#icon_clip_japanese_512)">
+    <rect x="24.0" y="24.0" width="464.0" height="464.0" rx="104.0" ry="104.0" fill="#0B1120"/>
+    <path d="M 158.0 205.2 L 187.0 262.0 L 269.8 292.5 L 249.5 395.2 L 295.0 367.8 L 315.5 262.5 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 278.8 180.8 L 250.0 221.0 L 334.8 253.2 L 315.8 356.2 L 365.0 326.5 L 385.5 220.5 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 115.0 121.8 L 146.5 182.5 L 234.2 215.2 L 263.2 175.5 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+    <g clip-path="url(#sym_clip_japanese_512)">
+      <path d="M 114.5 121.5 L 146.5 182.5 L 234.5 215.5 Z" fill="#E2E8F0"/><path d="M 334.7 253.3 L 315.5 356.5 L 365.0 326.5 Z" fill="#E2E8F0"/><path d="M 157.5 205.0 L 187.0 262.0 L 269.7 292.5 L 315.5 262.5 L 245.5 262.5 Z" fill="#E2E8F0"/><path d="M 269.7 292.5 L 295.0 368.0 L 316.0 262.5 Z" fill="#E2E8F0"/>
+    </g>
+  </g>
+</svg>
