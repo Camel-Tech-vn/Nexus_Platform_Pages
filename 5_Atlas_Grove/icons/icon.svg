@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <clipPath id="icon_clip_atlas_grove_512">
+      <rect x="24.0" y="24.0" width="464.0" height="464.0" rx="104.0" ry="104.0"/>
+    </clipPath>
+    <clipPath id="sym_clip_atlas_grove_512">
+      <path d="M 274.5 313.5 L 276.8 349.2 L 353.5 389.2 L 419.0 389.0 L 341.5 256.8 Z" fill-rule="evenodd"/><path d="M 237.2 314.2 L 171.0 256.2 L 93.0 389.0 L 159.0 389.2 L 234.5 349.8 Z" fill-rule="evenodd"/><path d="M 298.8 185.0 L 265.8 238.8 L 268.5 246.0 L 286.8 276.8 L 332.0 241.8 Z" fill-rule="evenodd"/><path d="M 256.2 113.2 L 179.8 241.2 L 224.5 276.2 L 288.8 169.2 Z" fill-rule="evenodd"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#icon_clip_atlas_grove_512)">
+    <rect x="24.0" y="24.0" width="464.0" height="464.0" rx="104.0" ry="104.0" fill="#0B1120"/>
+    <path d="M 274.5 313.5 L 276.8 349.2 L 353.5 389.2 L 419.0 389.0 L 341.5 256.8 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 237.2 314.2 L 171.0 256.2 L 93.0 389.0 L 159.0 389.2 L 234.5 349.8 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 298.8 185.0 L 265.8 238.8 L 268.5 246.0 L 286.8 276.8 L 332.0 241.8 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 256.2 113.2 L 179.8 241.2 L 224.5 276.2 L 288.8 169.2 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+    <g clip-path="url(#sym_clip_atlas_grove_512)">
+      <path d="M 206.0 287.0 L 159.0 389.5 L 235.0 350.0 L 237.5 314.0 Z" fill="#E2E8F0"/><path d="M 274.3 313.5 L 276.5 349.5 L 353.5 389.5 L 306.0 287.0 Z" fill="#E2E8F0"/>
+    </g>
+  </g>
+</svg>
