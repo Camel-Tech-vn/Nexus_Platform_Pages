@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <clipPath id="icon_clip_galaxy_512">
+      <rect x="24.0" y="24.0" width="464.0" height="464.0" rx="104.0" ry="104.0"/>
+    </clipPath>
+    <clipPath id="sym_clip_galaxy_512">
+      <path d="M 233.8 316.5 L 262.8 377.5 L 340.5 413.8 L 322.2 361.8 Z" fill-rule="evenodd"/><path d="M 216.8 310.0 L 94.5 349.8 L 141.0 415.5 L 248.5 379.8 Z" fill-rule="evenodd"/><path d="M 257.5 265.5 L 230.2 299.8 L 316.0 344.2 L 300.0 296.0 Z" fill-rule="evenodd"/><path d="M 383.8 263.2 L 314.2 296.0 L 354.2 414.2 L 420.2 366.2 Z" fill-rule="evenodd"/><path d="M 192.0 235.0 L 129.2 263.2 L 94.0 336.5 L 148.0 317.8 Z" fill-rule="evenodd"/><path d="M 247.0 257.2 L 209.5 230.8 L 165.8 312.2 L 215.8 296.2 Z" fill-rule="evenodd"/><path d="M 348.0 199.5 L 298.2 215.5 L 266.2 255.2 L 303.2 281.8 Z" fill-rule="evenodd"/><path d="M 419.2 176.2 L 365.2 194.5 L 321.2 277.5 L 383.5 249.0 Z" fill-rule="evenodd"/><path d="M 196.2 168.2 L 212.5 217.0 L 256.0 247.2 L 283.0 213.0 Z" fill-rule="evenodd"/><path d="M 159.0 98.2 L 92.8 146.0 L 128.2 249.5 L 198.8 217.2 Z" fill-rule="evenodd"/><path d="M 172.5 97.5 L 191.0 151.0 L 278.8 196.0 L 249.5 134.0 Z" fill-rule="evenodd"/><path d="M 372.2 97.0 L 264.0 133.2 L 296.2 202.2 L 418.5 163.0 Z" fill-rule="evenodd"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#icon_clip_galaxy_512)">
+    <rect x="24.0" y="24.0" width="464.0" height="464.0" rx="104.0" ry="104.0" fill="#0B1120"/>
+    <path d="M 233.8 316.5 L 262.8 377.5 L 340.5 413.8 L 322.2 361.8 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 216.8 310.0 L 94.5 349.8 L 141.0 415.5 L 248.5 379.8 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 257.5 265.5 L 230.2 299.8 L 316.0 344.2 L 300.0 296.0 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 383.8 263.2 L 314.2 296.0 L 354.2 414.2 L 420.2 366.2 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 192.0 235.0 L 129.2 263.2 L 94.0 336.5 L 148.0 317.8 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 247.0 257.2 L 209.5 230.8 L 165.8 312.2 L 215.8 296.2 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 348.0 199.5 L 298.2 215.5 L 266.2 255.2 L 303.2 281.8 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 419.2 176.2 L 365.2 194.5 L 321.2 277.5 L 383.5 249.0 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 196.2 168.2 L 212.5 217.0 L 256.0 247.2 L 283.0 213.0 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 159.0 98.2 L 92.8 146.0 L 128.2 249.5 L 198.8 217.2 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 172.5 97.5 L 191.0 151.0 L 278.8 196.0 L 249.5 134.0 Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M 372.2 97.0 L 264.0 133.2 L 296.2 202.2 L 418.5 163.0 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+    <g clip-path="url(#sym_clip_galaxy_512)">
+      <path d="M 191.0 151.0 L 278.7 196.0 L 249.5 134.0 Z" fill="#E2E8F0"/><path d="M 365.3 194.5 L 321.3 277.5 L 383.5 249.0 Z" fill="#E2E8F0"/><path d="M 233.7 316.5 L 262.7 377.5 L 322.3 361.7 Z" fill="#E2E8F0"/><path d="M 192.0 235.0 L 129.3 263.3 L 148.0 317.7 Z" fill="#E2E8F0"/>
+    </g>
+  </g>
+</svg>

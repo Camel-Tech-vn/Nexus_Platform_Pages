@@ -1,0 +1,32 @@
+{
+  "name": "Galaxy",
+  "short_name": "Galaxy",
+  "description": "Không gian điều phối hằng ngày trong Nexus Platform. Mở Galaxy mỗi sáng để biết mình cần làm gì, đang ở đâu và muốn hướng đến điều gì.",
+  "start_url": "/Nexus_Platform_Pages/99_Galaxy/today/",
+  "scope": "/Nexus_Platform_Pages/99_Galaxy/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#EEF1EA",
+  "background_color": "#EEF1EA",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/Nexus_Platform_Pages/99_Galaxy/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/Nexus_Platform_Pages/99_Galaxy/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Nexus_Platform_Pages/99_Galaxy/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
